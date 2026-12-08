@@ -10,4 +10,4 @@ jobs:
   gamma:
     uses: yu-fukunaga/dependabot-test-shared/.github/workflows/gamma.yml@2dccba425fb4a02c6fbd70c9e837af36079b7e23 # gamma/v0.1.0
   delta:
-    uses: yu-fukunaga/dependabot-test-shared/.github/workflows/delta.yml@2dccba425fb4a02c6fbd70c9e837af36079b7e23 # delta/v0.1.0
+    uses: yu-fukunaga/dependabot-test-shared/.github/workflows/delta.yml@21509fc4c7bf8bae1700ba67046016cc324c59f2 # delta/v0.2.0
