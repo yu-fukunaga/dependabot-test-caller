@@ -6,7 +6,7 @@ jobs:
   alpha:
     uses: yu-fukunaga/dependabot-test-shared/.github/workflows/alpha.yml@0c2a439afede54a9ae527e11f4d83e81a6ebcdd5 # alpha/v0.1.0
   beta:
-    uses: yu-fukunaga/dependabot-test-shared/.github/workflows/beta.yml@96b45c793fca904df1c1bae86363299ada1aa8fc # beta/v0.1.0
+    uses: yu-fukunaga/dependabot-test-shared/.github/workflows/beta.yml@36ebb520319d2a96652acb119cfccaff1f5b4fca # beta/v0.2.0
   gamma:
     uses: yu-fukunaga/dependabot-test-shared/.github/workflows/gamma.yml@2dccba425fb4a02c6fbd70c9e837af36079b7e23 # gamma/v0.1.0
   delta:
